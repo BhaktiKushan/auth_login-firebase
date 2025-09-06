@@ -40,9 +40,14 @@ const Navbar = () => {
         </Typography>
         <Box>
           {user ? (
+            <>
+            <Button color="inherit" component={Link} to="/user">
+                Profile
+              </Button>
             <Button color="inherit" onClick={handleLogout}>
               Logout
             </Button>
+            </>
           ) : (
             <>
               <Button color="inherit" component={Link} to="/login">

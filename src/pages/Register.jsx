@@ -34,7 +34,7 @@ const Register = () => {
         formData.email,
         formData.password
       );
-      navigate('/');
+      navigate('/user');
     } catch (err) {
       setError(err.message);
       console.error(err);

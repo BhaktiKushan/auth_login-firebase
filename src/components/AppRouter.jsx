@@ -6,6 +6,7 @@ import Register from '../pages/Register';
 import Dashboard from '../pages/Dashboard';
 import NotFound from '../pages/NotFound';
 import PrivateRoute from './PrivateRoute';
+import User from '../pages/User';
 
 const AppRouter = ({ user }) => {
   return (
@@ -18,6 +19,14 @@ const AppRouter = ({ user }) => {
         element={
           <PrivateRoute user={user}>
             <Dashboard />
+          </PrivateRoute>
+        }
+      />
+      <Route
+        path="/user"
+        element={
+          <PrivateRoute user={user}>
+            <User />
           </PrivateRoute>
         }
       />

@@ -6,7 +6,7 @@ This document outlines the project structure, features, and design of the React 
 
 ## Current State
 
-The application has a robust routing system with a Material-UI navigation bar, a protected dashboard, and pages for Home, Login, Register, and Not Found. The application has been refactored for better organization and maintainability. Firebase is integrated for user authentication, and the UI is designed with Material-UI components.
+The application has a robust routing system with a Material-UI navigation bar, a protected dashboard, and pages for Home, Login, Register, User, and Not Found. The application has been refactored for better organization and maintainability. Firebase is integrated for user authentication, and the UI is designed with Material-UI components.
 
 ## Implemented Features
 
@@ -16,7 +16,7 @@ The application has a robust routing system with a Material-UI navigation bar, a
 *   **Routing:**
     *   `react-router-dom` installed.
     *   Centralized routing in `AppRouter.jsx`.
-    *   Routes for `/`, `/login`, `/register`, `/dashboard`, and a `*` (Not Found) catch-all.
+    *   Routes for `/`, `/login`, `/register`, `/dashboard`, `/user` and a `*` (Not Found) catch-all.
     *   `PrivateRoute` component to protect authenticated routes.
 *   **UI Components:**
     *   A Material-UI navigation bar with conditional rendering for logged-in and logged-out states.
@@ -24,6 +24,7 @@ The application has a robust routing system with a Material-UI navigation bar, a
     *   A Material-UI register form with a link to the login page.
     *   A hero section on the Home page with a background image and custom font.
     *   A `Dashboard` page for authenticated users.
+    *   A `User` page for authenticated users to view and update their details.
     *   A `NotFound` page for invalid routes.
     *   A `Footer` component.
 *   **Dependencies:**
